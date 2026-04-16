@@ -39,7 +39,7 @@ label +.radio-wrapper {
   }
 
   &:hover, &:focus-within {
-    border-color: var(--stroke-hightlight);
+    border-color: var(--stroke-highlight);
 
     & .radio-image {
       background-image: url(../../icons/radio-hover.svg);
@@ -47,7 +47,7 @@ label +.radio-wrapper {
   }
 
   &:has(input:checked) {
-    border-color: 2px solid var(--stroke-hightlight);
+    border-color: 2px solid var(--stroke-highlight);
 
     & .radio-image {
       background-image: url(../../icons/radio-defalut.svg);
